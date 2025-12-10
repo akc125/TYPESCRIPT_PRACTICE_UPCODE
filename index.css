@@ -1,0 +1,108 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+       body{
+        font-family: sans-serif;
+        background-color: #f8f9fa;
+       }
+
+
+
+        .container {
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            padding: 20px;
+            font-family: sans-serif;
+            justify-content: space-evenly;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+
+
+        .product-list{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+            justify-content: center;
+        }
+
+        .product-card {
+            height: auto;
+            width: 300px;
+        background-color: #fff;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        padding: 15px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 200px;
+            margin-bottom: 10px;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+        .product-image img:hover{
+            transform: scale(1.05);
+        }
+
+        .product-details h4 {
+            font-size: 16px;
+            margin: 10px 0 5px;
+        }
+
+        .product-details p {
+            font-size: 12px;
+            color: #555;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            
+        }
+        
+    
+
+        .product-meta {
+
+            display: flex;
+            justify-content: space-between;
+            text-align: center;
+            font-size: 12px;
+            margin: 10px 0;
+        }
+
+        .product-meta small:first-child::before {
+            content: '$';
+            font-weight: bold;
+        }
+        .product-button{
+            display: flex;
+            justify-content: space-evenly;
+            margin-top: 10px;
+
+        }
+        .product-button button{
+            font-size: 12px;
+
+            transition: background-color 0.3s;
+        }
+        .product-button button:hover{
+            transform: scale(1.05);
+        }
+        .product-button .btn-primary:hover{
+            background-color: #0047ab;
+        }
